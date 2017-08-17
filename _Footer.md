@@ -1,5 +1,1 @@
-# 1.Android Manager??
-
-test message
-
-# 2.How to install
+COPYRIGHT ⓒ 2017 by And Team All rights Reserved
