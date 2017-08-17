@@ -1,1 +1,3 @@
-1.설치방법(How to install)
+1.Android Manager??
+ test message
+2.How to install
